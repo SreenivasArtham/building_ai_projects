@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "sreeni_triage": "./sreeni_graph.py:graph"
+  },
+  "env": ".env"
+}
